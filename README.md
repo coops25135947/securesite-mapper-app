@@ -4,4 +4,4 @@ This repository only hosts the built, offline web app. It holds no project data:
 
 Open: https://coops25135947.github.io/securesite-mapper-app/
 
-SHA-256 of index.html: 9054205c2565a903f295dfd675db8cf0e1c51724190b0e2b86701b6ccf4c7053
+SHA-256 of index.html: dfc3117507497fe2c6e88687d192b838f8fd836ea680cd583e2c49a1009c182e
